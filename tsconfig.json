@@ -27,6 +27,6 @@
     "noImplicitAny": false,
     "sourceMap": true,
   },
-  "include": ["src/**/*", "specs/**/*"],
+  "include": ["src/**/*", "specs/**/*", "./" ],
   "exclude": ["node_modules", "specs/data"]
 }
